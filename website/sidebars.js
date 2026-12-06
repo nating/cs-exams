@@ -110,7 +110,8 @@ module.exports = {
         'knowledge-and-data-engineering',
         'research-methods',
         'scalable-computing',
-        'security-and-privacy'
+        'security-and-privacy',
+        'urban-computing'
       ],
     },
   ],
