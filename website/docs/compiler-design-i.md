@@ -17,7 +17,7 @@ CSU33071
 
 -   [2019/20 (Section D only, MCQ unpublished)](https://www.tcd.ie/academicregistry/exams/assets/local/past%20papers201920/CSU/CSU33071-1.PDF)
 -   [2018](https://www.tcd.ie/academicregistry/exams/assets/local/past-papers2018/CS/CS3071-1.PDF)
--   [2017](https://github.com/nating/cs-exams/blob/master/assets/unpublished-papers/CS3071%2016_17%20Final.pdf)
+-   [2017](https://cs-exams.com/unpublished-papers/CS3071%2016_17%20Final.pdf)
 -   [2016](https://www.tcd.ie/academicregistry/exams/assets/local/past-papers2016/CS/CS3071-1.PDF)
 -   [2015](https://www.tcd.ie/academicregistry/exams/assets/local/past-papers2015/CS/CS3071-1.PDF)
 -   [2014](https://www.tcd.ie/academicregistry/exams/assets/local/past-papers2014/CS/CS30711.pdf)
